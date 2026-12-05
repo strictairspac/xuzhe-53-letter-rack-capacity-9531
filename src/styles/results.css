@@ -36,3 +36,15 @@
 .plot-diagram polyline { stroke: var(--accent); stroke-width: 2.5px; fill: none; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .plot-diagram polyline[data-tone=neutral] { stroke: var(--muted); stroke-dasharray: 6 5; }
 .plot-diagram polyline[data-tone=warn] { stroke: var(--warn); }
+
+.allocation-panel .panel-tip { color: var(--muted); font-size: 13px; }
+.allocation-panel .baseline-title { margin: 18px 0 10px; font-size: 15px; }
+.allocation-panel table { font-size: 13px; }
+.allocation-panel th small, .placement-chip small { color: var(--muted); font-weight: 400; }
+.placement-chip { display: inline-flex; gap: 5px; align-items: baseline; margin: 2px 6px 2px 0; padding: 3px 8px; border: 1px solid var(--line); background: var(--bg); white-space: nowrap; }
+.placement-chip[data-foreign=true] { border-color: var(--warn); }
+.placement-chip[data-stable=true] { border-color: var(--accent); }
+.allocation-panel tbody tr[data-reconfirm=true] { box-shadow: inset 3px 0 0 var(--warn); }
+.muted { color: var(--muted); }
+.ledger-note { padding: 12px 14px; background: var(--panel-strong); font-size: 13px; display: grid; gap: 4px; margin: 12px 0; }
+.ledger-note code { font-family: var(--code); }
